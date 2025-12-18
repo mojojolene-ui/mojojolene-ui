@@ -1,5 +1,9 @@
 ## Hi there 👋
-
+I'm Jolene, a Game Production student based in San Antonio Texas.
+My current workflow consists of creating 3-D models, animations in 3DS Max and importing them into Unreal Engine.
+I am actively learning more about 3-D Software, CGI, Coding, and working with Game Engines.
+I enjoy merging different medias together using Figma, Procreate, Photoshop for 2-D creation.
+You can reach me through my socials below. Thanks for stopping by!
 <!--
 **mojojolene-ui/mojojolene-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
